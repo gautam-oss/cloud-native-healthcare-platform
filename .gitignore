@@ -1,0 +1,27 @@
+# Maven
+target/
+**/target/
+.mvn/
+.mvnw
+.mvnw.cmd
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Docker
+docker-compose.override.yml
+
+# Kubernetes
+*.yaml
+
+# Temporary
+*.tmp

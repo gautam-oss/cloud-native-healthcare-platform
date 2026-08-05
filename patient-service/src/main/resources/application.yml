@@ -1,0 +1,10 @@
+server:
+  port: 8081
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/healthcare}
+    username: ${SPRING_DATASOURCE_USERNAME:healthcare}
+    password: ${SPRING_DATASOURCE_PASSWORD:healthcare}
+  redis:
+    host: ${SPRING_REDIS_HOST:localhost}
+    port: ${SPRING_REDIS_PORT:6379}
